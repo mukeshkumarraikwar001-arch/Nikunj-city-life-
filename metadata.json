@@ -1,0 +1,8 @@
+{
+  "name": "Nikunj City Life",
+  "description": "Playable 3D urban coin-collection game and interactive Unreal Engine ACityPlayer controller simulator with live speed tuning and companion C++ source.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
